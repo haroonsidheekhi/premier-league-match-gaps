@@ -1,0 +1,2 @@
+PASS: 380 paired matches, 760 unique team-games, 20 teams, 740 comparable rows, 20 excluded rows.
+PASS: all six original group counts, points averages and win percentages reproduced.

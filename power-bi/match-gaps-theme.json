@@ -1,0 +1,7 @@
+{
+  "name": "Match Gap Analysis",
+  "dataColors": ["#0F766E", "#D97706", "#52759D", "#A69D8C", "#64748B"],
+  "background": "#F3F6F4",
+  "foreground": "#17332C",
+  "tableAccent": "#0F766E"
+}

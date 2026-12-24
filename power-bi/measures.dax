@@ -1,0 +1,21 @@
+// Create these as separate measures in the TeamGames table.
+// Keep the page filter GapCategory <> "Not comparable" for comparisons.
+
+Team Games = COUNTROWS(TeamGames)
+
+Distinct Matches = DISTINCTCOUNT(TeamGames[MatchID])
+
+Points = SUM(TeamGames[Points])
+
+Points per Game = DIVIDE([Points], [Team Games])
+
+Wins = SUM(TeamGames[Won])
+
+Win Rate = DIVIDE([Wins], [Team Games])
+
+Average Gap (Days) = AVERAGE(TeamGames[DaysSinceLeagueGame])
+
+Goals per Game = DIVIDE(SUM(TeamGames[GoalsFor]), [Team Games])
+
+Comparable Team Games =
+CALCULATE([Team Games], KEEPFILTERS(GapCategories[GapCategory] <> "Not comparable"))
