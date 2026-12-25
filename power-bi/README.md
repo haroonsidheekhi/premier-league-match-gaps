@@ -21,6 +21,8 @@ The preview is a static example generated from the data, not a screenshot of Pow
 
 The dataset includes 380 fixtures, represented by 760 team-games. Twenty team-game rows lack comparable previous league dates; the comparison excludes them. The report's opening view should therefore show 740 team-games. The validation script checks the pairing of opponents, scores, points and six groups against the original SQL output. The DAX expressions have not been executed in Power BI Desktop.
 
+After building the report, check that the opening view shows 740 team-games across 370 matches. With Home selected, it should show 370 team-games. For Home and Fewer days, expect 97 team-games and 1.94 points per game.
+
 Each row is one team's perspective, so 740 team-games are not 740 separate fixtures. Club and venue filters affect the denominator: a measure uses the rows that are in view. Match gaps here are calendar days between league games, not actual recovery time. Cup matches, travel and team strength may explain differences.
 
 Data: [OpenFootball football.json](https://github.com/openfootball/football.json), public-domain CC0, through the existing repository exports. This is an optional report extension; the original Python, SQL and source files do not change. Prepared with AI assistance and checked against the original exports.
