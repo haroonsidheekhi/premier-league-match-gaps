@@ -4,6 +4,8 @@ When a team plays two league matches just a few days apart, it's easy to assume 
 
 This project looks at all 380 matches in the 2023/24 Premier League. For each team, I calculated the number of calendar days since its previous league match, then compared that figure with the opponent's. I also checked each team's points from its last five league matches, using only games that took place before the match being analysed.
 
+Power BI: [View the report preview](power-bi/report-preview.png) or [build the report](power-bi/README.md) using the included data and measures. The preview is a static image; no PBIX file is included.
+
 ## What the results show
 
 | Days compared with opponent | Home matches | Home points per game | Away matches | Away points per game |
