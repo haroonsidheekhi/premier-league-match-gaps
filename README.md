@@ -20,6 +20,26 @@ The extra table in `results_by_form.csv` splits matches by the teams' previous f
 
 ![Average points for home and away teams according to days since their previous league match](points_by_days.svg)
 
+## A follow-up: compare the same club
+
+The first comparison mixes clubs of different strengths. To check whether the pattern is still visible when comparing the same club, I split each club's games into home and away matches. In each group, I compared points per game when the club had fewer league-match days than its opponent against games when it had more.
+
+With at least three matches in each category, 31 of the 40 club-venue groups qualify (343 team-games). In 22 of those 31 groups, the club earned more points per game with fewer league-match days. Giving each qualifying group equal weight, the difference is **+0.29 points per game** (home +0.25; away +0.34).
+
+![Within-club fixture gap comparison and sample-size sensitivity](within_club.svg)
+
+The difference remains positive when the minimum is varied from one to five matches per category, but the groups included also change. This is a descriptive check, not evidence that short breaks help performance. Opponent strength, scheduling, other competitions and small samples still matter. Equal-gap matches are not included, and league-match days are not the same as actual rest.
+
+Run the follow-up and its tests:
+
+```bash
+python within_club.py
+python -m unittest discover -s tests -v
+```
+
+- `within_club_groups.csv`: complete club-venue groups, sample sizes, points and differences.
+- `within_club_sensitivity.csv`: comparison at each minimum from one to five, split by venue and overall.
+
 ## Run the project
 
 You only need Python 3 with SQLite support. No external packages are required.
